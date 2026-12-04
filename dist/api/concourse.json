@@ -1,0 +1,140 @@
+{
+  "portal": "https://greatbeyond.raggiesoft.com",
+  "steward": "The Timekeeper (they/them)",
+  "libraryUrl": "https://books.raggiesoft.com/great-beyond",
+  "lines": [
+    {
+      "direction": "inbound",
+      "bayOrTrack": "BUS BAY 00",
+      "corridor": "Low-Floor Accessible Coach",
+      "originOrDest": "City & Regional Routes -> Outer Bus Bays",
+      "accessibility": "Kneeling right-hand curb ramp · Pain-free ride",
+      "status": "KNEELING AT CURB"
+    },
+    {
+      "direction": "inbound",
+      "bayOrTrack": "TRACK 01",
+      "corridor": "Brass & Mahogany Sleeper Express",
+      "originOrDest": "Long-Distance & Cross-World Lines -> Outer Rail",
+      "accessibility": "Zero-gap stone platform · Restful compartments",
+      "status": "LEVEL BOARDING"
+    },
+    {
+      "direction": "outbound",
+      "bayOrTrack": "PROMENADE A",
+      "corridor": "Orchard Line Open-Air Streetcar",
+      "originOrDest": "Departures Promenade -> Blossom Crescent & Lake",
+      "accessibility": "Flush terrazzo rails · Hot cocoa kiosk adjacent",
+      "status": "COCOA READY"
+    },
+    {
+      "direction": "outbound",
+      "bayOrTrack": "PIER 04",
+      "corridor": "Harbor Line Accessible Ferry",
+      "originOrDest": "Harbor Slip -> Waterfront Cottages & Hearthwood",
+      "accessibility": "Wide hydraulic gangway · Counterweight gondola link",
+      "status": "CLEAR GANGWAY"
+    },
+    {
+      "direction": "outbound",
+      "bayOrTrack": "PROMENADE B",
+      "corridor": "Ironstone & Starlight Express",
+      "originOrDest": "Departures Promenade -> Starlight Amphitheater",
+      "accessibility": "Step-free curved terraces · Sensory-tuned acoustics",
+      "status": "ON SCHEDULE"
+    },
+    {
+      "direction": "outbound",
+      "bayOrTrack": "VIADUCT 07",
+      "corridor": "Glass-Dome Mountain Excursion Loop",
+      "originOrDest": "Infinite Archive -> River Gorge Scenic Viaduct",
+      "accessibility": "Panoramic dome cars · Pure transit joyrides forever",
+      "status": "OPEN OBSERVATION"
+    }
+  ],
+  "districts": [
+    {
+      "slug": "orchard-district",
+      "title": "The Orchard District",
+      "kicker": "Residential Sanctuary · Flush-Rail Streetcars"
+    },
+    {
+      "slug": "harbor-and-hearthwood",
+      "title": "The Harbor Quarter & Hearthwood Glades",
+      "kicker": "Coastal Workshops & Star-Moss Forest Glades"
+    },
+    {
+      "slug": "departures-promenade",
+      "title": "The District Departures Promenade & Cocoa Kiosk",
+      "kicker": "Zone 3 · Right Beyond Check-In"
+    },
+    {
+      "slug": "starlight-amphitheater",
+      "title": "The Starlight Amphitheater & Ironstone Green",
+      "kicker": "Live Music · Zero Curfews · Sensory-Safe Sound"
+    },
+    {
+      "slug": "infinite-archive",
+      "title": "The Infinite Archive, Maker Observatory & Excursion Viaduct",
+      "kicker": "Books, Tabletop Games, Workshops & Scenic Loops"
+    }
+  ],
+  "books": [
+    {
+      "slug": "early-train-home",
+      "title": "The Early Train Home",
+      "readerUrl": "https://books.raggiesoft.com/early-train-home",
+      "earthlyBooks": [
+        {
+          "slug": "waystation",
+          "title": "The Uncharted Waystation",
+          "relationship": "Where Grandpa Walter, Grandma Maggie, Arthur & Claire Lennox Lived in Life"
+        },
+        {
+          "slug": "katie",
+          "title": "Katie & Nathaniel",
+          "relationship": "Where Transit Engineer David Prairie Lived in Life"
+        },
+        {
+          "slug": "drew",
+          "title": "The Drew Narrative",
+          "relationship": "Where Drew & Maggie's Father Lived in Life"
+        },
+        {
+          "slug": "aubrie",
+          "title": "The Eleventh Child",
+          "relationship": "Where Uncle Richard Jenkins Lived in Life"
+        },
+        {
+          "slug": "bob-emily",
+          "title": "The Heart-Hum",
+          "relationship": "Supporting Family Ties Across the Ocean View Archives"
+        }
+      ]
+    },
+    {
+      "slug": "harbor-line-bennetts",
+      "title": "Harbor Line",
+      "readerUrl": "https://books.raggiesoft.com/harbor-line-bennetts",
+      "earthlyBooks": [
+        {
+          "slug": "nichole",
+          "title": "Nichole",
+          "relationship": "Where Fraternal Twins Patrick & Nichole Bennett Lived in Life"
+        }
+      ]
+    },
+    {
+      "slug": "orchard-light",
+      "title": "Orchard Light",
+      "readerUrl": "https://books.raggiesoft.com/orchard-light",
+      "earthlyBooks": [
+        {
+          "slug": "alex-chloe",
+          "title": "Beyond Words",
+          "relationship": "Where Alex Miller, Chloé Mason & Megan Carter Lived in Life"
+        }
+      ]
+    }
+  ]
+}

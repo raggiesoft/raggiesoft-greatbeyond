@@ -1,0 +1,5 @@
+# The Great Beyond — Grand Concourse Zero (https://greatbeyond.raggiesoft.com)
+User-agent: *
+Allow: /
+
+Sitemap: https://greatbeyond.raggiesoft.com/sitemap.xml
