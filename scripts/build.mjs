@@ -114,9 +114,9 @@ const FALLBACK_GREAT_BEYOND_BOOKS = [
     slug: 'orchard-light',
     title: 'Orchard Light',
     short_description:
-      'Reunited at twenty-five in The Orchard District, Alex, Chloé, and Megan begin an unhurried eternity together.',
+      'Arriving at Grand Concourse Zero, Alex, Chloé, and Megan reunite at twenty-five and step into forever.',
     description:
-      'Picking up on the sunlit-meets-starlight flagstone lanes of The Orchard District right after their check-in at Grand Concourse Zero, Orchard Light follows twenty-five-year-old Alex Miller, coppery-haired Chloé Mason, and twenty-eight-year-old Megan Carter into the first morning of forever.',
+      'Beginning the afternoon after Lake Memphremagog as a kneeling midnight-teal coach and a brass-and-mahogany sleeper train glide into Grand Concourse Zero, Orchard Light welcomes Alex Miller, Chloé Mason, and Megan Carter into Check-In with The Timekeeper, an unmarked U.S. versus Canadian border-shelf edition, and Blossom Crescent.',
     image: '/raggiesoft-books/images/covers/2x3/orchard-light.jpg',
     earthly_books: [
       {
